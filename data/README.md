@@ -1,15 +1,5 @@
-##  files for COMM1280 Final Data Project
+## Data files for COMM1280 Final Data Project
 
-* This folder should contain the data files you have used in your analysis
-
-
-* You should update this README file to list and describe the files.
-
-
-* You can also create additional sub-folders to better organize your data.
-    * For example, you could have a folder called `raw` or `orig` to contain the original data files you downloaded and then a folder called `final` or `clean` that contains versions of these data sheets that you have worked with to clean up missing data, to subset or merge etc.
-    
-    
-TESTING
-
-        Data project on Bucks County
+* Raw data files for turnout by precinct for each election from 2018 to 2025
+  * Named `20XX_primary_by_precinct.csv` or `20XX_general_by_precinct.csv`
+* `bucks_county_precincts.geojson` - GeoJSON file for precinct map visualizations
