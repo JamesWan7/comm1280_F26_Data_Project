@@ -1,0 +1,307 @@
+District #,Municipality (derived),Precinct,Dist Code,Voted Rep,Voted Dem,Voted Oth,Voted Total,Not Voted Rep,Not Voted Dem,Not Voted Oth,Not Voted Total,Total (V + NV),Voted %
+01,Bedminster Twp,Bedminster Twp East,01010-1,516,258,53,827,"1,044",618,394,"2,056","2,883",28.7%
+01,Bedminster Twp,Bedminster Twp West,01020-1,482,290,57,829,947,594,387,"1,928","2,757",30.1%
+02,Bensalem Twp,Bensalem Twp Lower East 1,02011-1,237,266,23,526,462,709,251,"1,422","1,948",27.0%
+02,Bensalem Twp,Bensalem Twp Lower East 2,02012-1,162,181,19,362,541,734,271,"1,546","1,908",19.0%
+02,Bensalem Twp,Bensalem Twp Lower East 3,02013-1,174,121,23,318,470,902,296,"1,668","1,986",16.0%
+02,Bensalem Twp,Bensalem Twp Lower East 4,02014-1,58,66,4,128,201,626,192,"1,019","1,147",11.2%
+02,Bensalem Twp,Bensalem Twp Lower East 5,02015-1,352,234,43,629,781,656,301,"1,738","2,367",26.6%
+02,Bensalem Twp,Bensalem Twp Lower East 6,02016-1,196,181,21,398,359,459,171,989,"1,387",28.7%
+02,Bensalem Twp,Bensalem Twp Lower East 7,02017-1,209,147,25,381,492,849,289,"1,630","2,011",18.9%
+02,Bensalem Twp,Bensalem Twp Lower East 8,02018-1,139,131,15,285,229,334,107,670,955,29.8%
+02,Bensalem Twp,Bensalem Twp Lower Middle 1,02021-1,222,148,18,388,407,463,199,"1,069","1,457",26.6%
+02,Bensalem Twp,Bensalem Twp Lower Middle 2,02022-1,146,99,12,257,319,298,139,756,"1,013",25.4%
+02,Bensalem Twp,Bensalem Twp Lower Middle 3,02023-1,330,177,25,532,606,555,251,"1,412","1,944",27.4%
+02,Bensalem Twp,Bensalem Twp Lower Middle 4,02024-1,90,72,17,179,276,616,223,"1,115","1,294",13.8%
+02,Bensalem Twp,Bensalem Twp Lower Middle 5,02025-1,59,87,10,156,264,815,244,"1,323","1,479",10.5%
+02,Bensalem Twp,Bensalem Twp Lower West,02030-1,141,148,19,308,456,645,231,"1,332","1,640",18.8%
+02,Bensalem Twp,Bensalem Twp Upper West,02040-1,203,119,9,331,465,525,203,"1,193","1,524",21.7%
+02,Bensalem Twp,Bensalem Twp Upper 1,02051-1,292,163,15,470,643,674,296,"1,613","2,083",22.6%
+02,Bensalem Twp,Bensalem Twp Upper 2,02052-1,106,75,5,186,223,361,130,714,900,20.7%
+02,Bensalem Twp,Bensalem Twp Upper 3,02053-1,82,202,13,297,297,729,197,"1,223","1,520",19.5%
+02,Bensalem Twp,Bensalem Twp Upper 4,02054-1,128,142,10,280,278,401,180,859,"1,139",24.6%
+02,Bensalem Twp,Bensalem Twp Upper 5,02055-1,162,108,19,289,447,701,293,"1,441","1,730",16.7%
+02,Bensalem Twp,Bensalem Twp Upper 6,02056-1,138,149,10,297,239,300,120,659,956,31.1%
+02,Bensalem Twp,Bensalem Twp Upper 7,02057-1,119,97,9,225,340,530,188,"1,058","1,283",17.5%
+02,Bensalem Twp,Bensalem Twp Upper 8,02058-1,138,123,14,275,384,512,269,"1,165","1,440",19.1%
+02,Bensalem Twp,Bensalem Twp Upper 9,02059-1,204,194,24,422,409,514,200,"1,123","1,545",27.3%
+02,Bensalem Twp,Bensalem Twp Upper 10,02060-1,239,203,31,473,466,526,164,"1,156","1,629",29.0%
+02,Bensalem Twp,Bensalem Twp Upper 11,02061-1,314,261,24,599,511,738,263,"1,512","2,111",28.4%
+02,Bensalem Twp,Bensalem Twp Upper 12,02062-1,137,130,9,276,360,525,205,"1,090","1,366",20.2%
+03,Bridgeton Twp,Bridgeton Twp,03000-1,128,134,17,279,307,210,188,705,984,28.4%
+04,Bristol Boro,Bristol Boro North 1,04011-1,31,120,3,154,108,447,106,661,815,18.9%
+04,Bristol Boro,Bristol Boro North 2,04012-1,43,102,5,150,111,377,95,583,733,20.5%
+04,Bristol Boro,Bristol Boro East 1,04021-1,101,367,14,482,147,393,95,635,"1,117",43.2%
+04,Bristol Boro,Bristol Boro East 2,04022-1,69,243,9,321,159,380,101,640,961,33.4%
+04,Bristol Boro,Bristol Boro West 1,04031-1,23,78,6,107,62,229,63,354,461,23.2%
+04,Bristol Boro,Bristol Boro West 2,04032-1,53,162,5,220,115,363,87,565,785,28.0%
+04,Bristol Boro,Bristol Boro West 3,04033-1,19,100,3,122,64,326,81,471,593,20.6%
+04,Bristol Boro,Bristol Boro South 1,04041-1,27,90,2,119,80,260,68,408,527,22.6%
+04,Bristol Boro,Bristol Boro South 2,04042-1,20,99,2,121,97,320,109,526,647,18.7%
+04,Bristol Boro,Bristol Boro South 3,04043-1,9,52,5,66,71,220,61,352,418,15.8%
+05,Bristol Twp,Bristol Twp 1st 1st,05011-1,124,118,16,258,469,555,212,"1,236","1,494",17.3%
+05,Bristol Twp,Bristol Twp 1st 2nd,05012-1,69,86,6,161,295,370,141,806,967,16.6%
+05,Bristol Twp,Bristol Twp 1st 3rd,05013-1,81,97,8,186,353,469,188,"1,010","1,196",15.6%
+05,Bristol Twp,Bristol Twp 2nd 1st,05021-1,56,101,12,169,301,714,266,"1,281","1,450",11.7%
+05,Bristol Twp,Bristol Twp 2nd 2nd,05022-1,36,57,3,96,181,327,118,626,722,13.3%
+05,Bristol Twp,Bristol Twp 2nd 3rd,05023-1,53,97,12,162,243,496,172,911,"1,073",15.1%
+05,Bristol Twp,Bristol Twp 3rd 1st,05031-1,42,115,8,165,174,585,123,882,"1,047",15.8%
+05,Bristol Twp,Bristol Twp 3rd 2nd,05032-1,60,110,7,177,239,601,171,"1,011","1,188",14.9%
+05,Bristol Twp,Bristol Twp 3rd 3rd,05033-1,42,77,8,127,207,406,123,736,863,14.7%
+05,Bristol Twp,Bristol Twp 4th 1st,05041-1,86,132,16,234,402,873,290,"1,565","1,799",13.0%
+05,Bristol Twp,Bristol Twp 4th 2nd,05042-1,73,152,19,244,308,806,210,"1,324","1,568",15.6%
+05,Bristol Twp,Bristol Twp 4th 3rd,05043-1,61,84,12,157,293,459,144,896,"1,053",14.9%
+05,Bristol Twp,Bristol Twp 5th 1st,05051-1,91,139,18,248,290,544,177,"1,011","1,259",19.7%
+05,Bristol Twp,Bristol Twp 5th 2nd,05052-1,30,117,10,157,162,886,175,"1,223","1,380",11.4%
+05,Bristol Twp,Bristol Twp 6th 1st,05061-1,64,98,10,172,230,381,172,783,955,18.0%
+05,Bristol Twp,Bristol Twp 6th 2nd,05062-1,74,125,6,205,236,433,169,838,"1,043",19.7%
+05,Bristol Twp,Bristol Twp 6th 3rd,05063-1,46,60,9,115,168,299,110,577,692,16.6%
+05,Bristol Twp,Bristol Twp 7th 1st,05071-1,99,118,12,229,331,580,205,"1,116","1,345",17.0%
+05,Bristol Twp,Bristol Twp 7th 2nd,05072-1,70,185,8,263,290,607,197,"1,094","1,357",19.4%
+05,Bristol Twp,Bristol Twp 8th 1st,05081-1,121,158,12,291,345,626,215,"1,186","1,477",19.7%
+05,Bristol Twp,Bristol Twp 8th 2nd,05082-1,121,168,9,298,407,625,268,"1,300","1,598",18.6%
+05,Bristol Twp,Bristol Twp 9th 1st,05091-1,93,178,20,291,380,645,255,"1,280","1,571",18.5%
+05,Bristol Twp,Bristol Twp 9th 2nd,05092-1,148,225,21,394,384,631,207,"1,222","1,616",24.4%
+05,Bristol Twp,Bristol Twp 9th 3rd,05093-1,137,235,18,390,387,619,218,"1,224","1,614",24.2%
+05,Bristol Twp,Bristol Twp 10th 1st,05101-1,77,104,9,190,252,387,142,781,971,19.6%
+05,Bristol Twp,Bristol Twp 10th 2nd,05102-1,52,117,11,180,213,497,165,875,"1,055",17.1%
+05,Bristol Twp,Bristol Twp 10th 3rd,05103-1,54,86,3,143,203,348,149,700,843,17.0%
+05,Bristol Twp,Bristol Twp 11th 1st,05111-1,90,179,10,279,350,563,205,"1,118","1,397",20.0%
+05,Bristol Twp,Bristol Twp 11th 2nd,05112-1,98,173,29,300,332,536,187,"1,055","1,355",22.1%
+06,Buckingham Twp,Buckingham Twp Lower 1,06011-1,388,305,68,761,"1,060",879,547,"2,486","3,247",23.4%
+06,Buckingham Twp,Buckingham Twp Lower 2,06012-1,302,232,40,574,463,335,187,985,"1,559",36.8%
+06,Buckingham Twp,Buckingham Twp Middle 1,06021-1,280,283,37,600,779,652,402,"1,833","2,433",24.7%
+06,Buckingham Twp,Buckingham Twp Middle 2,06022-1,198,203,38,439,401,405,246,"1,052","1,491",29.4%
+06,Buckingham Twp,Buckingham Twp Upper 1,06031-1,325,281,65,671,686,600,390,"1,676","2,347",28.6%
+06,Buckingham Twp,Buckingham Twp Upper 2,06032-1,384,296,68,748,763,568,448,"1,779","2,527",29.6%
+06,Buckingham Twp,Buckingham Twp Upper 3,06033-1,209,149,34,392,514,431,330,"1,275","1,667",23.5%
+06,Buckingham Twp,Buckingham Twp Upper 4,06034-1,270,222,47,539,631,476,285,"1,392","1,931",27.9%
+07,Chalfont Boro,Chalfont Boro,07000-1,462,437,54,953,896,961,467,"2,324","3,277",29.1%
+08,Doylestown Boro,Doylestown Boro 1st 1st,08011-1,145,316,21,482,244,224,131,599,"1,081",44.6%
+08,Doylestown Boro,Doylestown Boro 1st 2nd,08012-1,119,304,26,449,218,266,164,648,"1,097",40.9%
+08,Doylestown Boro,Doylestown Boro 2nd 1st,08021-1,108,235,23,366,216,340,168,724,"1,090",33.6%
+08,Doylestown Boro,Doylestown Boro 2nd 2nd,08022-1,158,295,38,491,423,536,293,"1,252","1,743",28.2%
+08,Doylestown Boro,Doylestown Boro 3rd 1st,08031-1,96,214,16,326,200,286,132,618,944,34.5%
+08,Doylestown Boro,Doylestown Boro 3rd 2nd,08032-1,81,199,34,314,198,266,138,602,916,34.3%
+09,Doylestown Twp,Doylestown Twp 1,09010-1,214,250,43,507,473,456,271,"1,200","1,707",29.7%
+09,Doylestown Twp,Doylestown Twp 2,09020-1,221,190,26,437,339,248,157,744,"1,181",37.0%
+09,Doylestown Twp,Doylestown Twp 3,09030-1,271,261,44,576,400,410,246,"1,056","1,632",35.3%
+09,Doylestown Twp,Doylestown Twp 4,09040-1,155,186,23,364,310,237,163,710,"1,074",33.9%
+09,Doylestown Twp,Doylestown Twp 5,09050-1,268,332,45,645,686,683,390,"1,759","2,404",26.8%
+09,Doylestown Twp,Doylestown Twp 6,09060-1,299,436,73,808,611,608,369,"1,588","2,396",33.7%
+09,Doylestown Twp,Doylestown Twp 7,09070-1,239,191,30,460,509,397,218,"1,124","1,584",29.0%
+09,Doylestown Twp,Doylestown Twp 8,09080-1,240,216,41,497,573,421,294,"1,288","1,785",27.8%
+10,Dublin Boro,Dublin Boro,10000-1,181,131,32,344,450,377,242,"1,069","1,413",24.3%
+11,Durham Twp,Durham Twp,11000-1,162,99,29,290,306,214,154,674,964,30.1%
+12,East Rockhill Twp,East Rockhill Twp 1,12010-1,381,201,40,622,777,492,329,"1,598","2,220",28.0%
+12,East Rockhill Twp,East Rockhill Twp 2,12020-1,379,253,33,665,724,448,292,"1,464","2,129",31.2%
+13,Falls Twp,Falls Twp 1st 1st,13011-1,161,234,19,414,466,721,285,"1,472","1,886",22.0%
+13,Falls Twp,Falls Twp 1st 2nd,13012-1,139,199,15,353,313,489,178,980,"1,333",26.5%
+13,Falls Twp,Falls Twp 1st 3rd,13013-1,105,122,16,243,190,293,150,633,876,27.7%
+13,Falls Twp,Falls Twp 1st 4th,13014-1,99,159,17,275,290,515,189,994,"1,269",21.7%
+13,Falls Twp,Falls Twp 1st 5th,13015-1,98,242,35,375,379,"1,352",543,"2,274","2,649",14.2%
+13,Falls Twp,Falls Twp 1st 6th,13016-1,133,188,26,347,365,440,162,967,"1,314",26.4%
+13,Falls Twp,Falls Twp 1st 7th,13017-1,53,114,10,177,372,833,357,"1,562","1,739",10.2%
+13,Falls Twp,Falls Twp 2nd 1st,13021-1,76,112,6,194,329,467,194,990,"1,184",16.4%
+13,Falls Twp,Falls Twp 2nd 2nd,13022-1,85,106,10,201,252,352,158,762,963,20.9%
+13,Falls Twp,Falls Twp 3rd 1st,13031-1,74,127,25,226,248,322,145,715,941,24.0%
+13,Falls Twp,Falls Twp 3rd 2nd,13032-1,116,245,17,378,510,"1,036",377,"1,923","2,301",16.4%
+13,Falls Twp,Falls Twp 4th 1st,13041-1,119,156,11,286,312,445,175,932,"1,218",23.5%
+13,Falls Twp,Falls Twp 4th 2nd,13042-1,51,86,5,142,206,348,135,689,831,17.1%
+13,Falls Twp,Falls Twp 4th 3rd,13043-1,94,128,15,237,270,393,142,805,"1,042",22.7%
+13,Falls Twp,Falls Twp 4th 4th,13044-1,63,129,15,207,226,367,154,747,954,21.7%
+13,Falls Twp,Falls Twp 4th 5th,13045-1,84,175,13,272,341,630,223,"1,194","1,466",18.6%
+13,Falls Twp,Falls Twp 4th 6th,13046-1,64,99,16,179,164,301,95,560,739,24.2%
+13,Falls Twp,Falls Twp 4th 7th,13047-1,60,91,7,158,166,294,109,569,727,21.7%
+14,Haycock Twp,Haycock Twp,14000-1,316,181,40,537,572,398,253,"1,223","1,760",30.5%
+15,Hilltown Twp,Hilltown Twp Blooming Glen 1,15011-1,434,175,41,650,665,301,234,"1,200","1,850",35.1%
+15,Hilltown Twp,Hilltown Twp Blooming Glen 2,15012-1,308,205,38,551,586,460,303,"1,349","1,900",29.0%
+15,Hilltown Twp,Hilltown Twp Blooming Glen 3,15013-1,298,189,26,513,628,454,336,"1,418","1,931",26.6%
+15,Hilltown Twp,Hilltown Twp Fairhill 1,15021-1,267,174,39,480,644,561,296,"1,501","1,981",24.2%
+15,Hilltown Twp,Hilltown Twp Fairhill 2,15022-1,361,214,54,629,739,422,291,"1,452","2,081",30.2%
+15,Hilltown Twp,Hilltown Twp Fairhill 2A,15022-2,7,0,2,9,4,12,9,25,34,26.5%
+15,Hilltown Twp,Hilltown Twp Hilltown,15030-1,530,234,47,811,757,418,312,"1,487","2,298",35.3%
+16,Hulmeville Boro,Hulmeville Boro,16000-1,77,77,9,163,223,251,121,595,758,21.5%
+17,Ivyland Boro,Ivyland Boro,17000-1,101,74,8,183,251,178,65,494,677,27.0%
+18,Langhorne Boro,Langhorne Boro,18000-1,136,199,20,355,282,366,143,791,"1,146",31.0%
+19,Langhorne Manor Boro,Langhorne Manor Boro,19000-1,179,111,17,307,233,181,96,510,817,37.6%
+20,Lower Makefield Twp,Lower Makefield Twp North 1,20011-1,239,262,40,541,469,524,316,"1,309","1,850",29.2%
+20,Lower Makefield Twp,Lower Makefield Twp North 2,20012-1,258,290,60,608,760,636,426,"1,822","2,430",25.0%
+20,Lower Makefield Twp,Lower Makefield Twp North 3,20013-1,303,261,57,621,820,699,489,"2,008","2,629",23.6%
+20,Lower Makefield Twp,Lower Makefield Twp North 4,20014-1,213,286,32,531,434,439,295,"1,168","1,699",31.3%
+20,Lower Makefield Twp,Lower Makefield Twp North 5,20015-1,195,301,61,557,649,788,465,"1,902","2,459",22.7%
+20,Lower Makefield Twp,Lower Makefield Twp North 6,20016-1,150,334,53,537,690,856,506,"2,052","2,589",20.7%
+20,Lower Makefield Twp,Lower Makefield Twp South 1,20021-1,156,244,40,440,332,357,241,930,"1,370",32.1%
+20,Lower Makefield Twp,Lower Makefield Twp South 2,20022-1,96,225,35,356,250,368,205,823,"1,179",30.2%
+20,Lower Makefield Twp,Lower Makefield Twp South 3,20023-1,163,223,35,421,395,496,307,"1,198","1,619",26.0%
+20,Lower Makefield Twp,Lower Makefield Twp South 4,20024-1,303,427,66,796,769,892,513,"2,174","2,970",26.8%
+20,Lower Makefield Twp,Lower Makefield Twp South 5,20025-1,160,215,26,401,357,355,237,949,"1,350",29.7%
+20,Lower Makefield Twp,Lower Makefield Twp South 6,20026-1,58,130,15,203,137,153,96,386,589,34.5%
+20,Lower Makefield Twp,Lower Makefield Twp South 7,20027-1,160,295,41,496,355,449,271,"1,075","1,571",31.6%
+20,Lower Makefield Twp,Lower Makefield Twp South 8,20028-1,131,196,36,363,344,326,212,882,"1,245",29.2%
+20,Lower Makefield Twp,Lower Makefield Twp South 9,20029-1,152,350,53,555,526,579,345,"1,450","2,005",27.7%
+21,Lower Southampton Twp,Lower Southampton Twp East 1,21011-1,194,228,25,447,456,481,269,"1,206","1,653",27.0%
+21,Lower Southampton Twp,Lower Southampton Twp East 2,21012-1,214,98,15,327,345,309,159,813,"1,140",28.7%
+21,Lower Southampton Twp,Lower Southampton Twp East 3,21013-1,264,159,25,448,411,409,161,981,"1,429",31.4%
+21,Lower Southampton Twp,Lower Southampton Twp East 4,21014-1,266,158,20,444,434,453,171,"1,058","1,502",29.6%
+21,Lower Southampton Twp,Lower Southampton Twp East 5,21015-1,249,148,10,407,388,373,124,885,"1,292",31.5%
+21,Lower Southampton Twp,Lower Southampton Twp West 1,21021-1,121,68,10,199,216,201,103,520,719,27.7%
+21,Lower Southampton Twp,Lower Southampton Twp West 2,21022-1,153,70,10,233,285,262,98,645,878,26.5%
+21,Lower Southampton Twp,Lower Southampton Twp West 3,21023-1,165,100,19,284,369,452,234,"1,055","1,339",21.2%
+21,Lower Southampton Twp,Lower Southampton Twp West 4,21024-1,160,81,6,247,343,380,191,914,"1,161",21.3%
+21,Lower Southampton Twp,Lower Southampton Twp West 5,21025-1,124,86,5,215,213,281,123,617,832,25.8%
+21,Lower Southampton Twp,Lower Southampton Twp West 6,21026-1,182,112,9,303,438,426,178,"1,042","1,345",22.5%
+21,Lower Southampton Twp,Lower Southampton Twp West 7,21027-1,106,64,13,183,329,287,167,783,966,18.9%
+22,Middletown Twp,Middletown Twp Lower 1,22010-1,284,224,34,542,654,766,342,"1,762","2,304",23.5%
+22,Middletown Twp,Middletown Twp Lower 2,22020-1,235,182,31,448,627,646,249,"1,522","1,970",22.7%
+22,Middletown Twp,Middletown Twp Lower 3,22030-1,126,130,8,264,304,320,118,742,"1,006",26.2%
+22,Middletown Twp,Middletown Twp Lower 4,22040-1,70,119,7,196,223,297,142,662,858,22.8%
+22,Middletown Twp,Middletown Twp Lower 5,22050-1,129,123,17,269,279,281,145,705,974,27.6%
+22,Middletown Twp,Middletown Twp Lower 6,22060-1,119,93,17,229,319,417,164,900,"1,129",20.3%
+22,Middletown Twp,Middletown Twp Lower 7,22070-1,95,118,13,226,297,445,207,949,"1,175",19.2%
+22,Middletown Twp,Middletown Twp Lower 8,22080-1,117,125,18,260,310,538,172,"1,020","1,280",20.3%
+22,Middletown Twp,Middletown Twp Lower 9,22090-1,136,191,15,342,377,516,190,"1,083","1,425",24.0%
+22,Middletown Twp,Middletown Twp Lower 10,22100-1,146,155,20,321,349,412,135,896,"1,217",26.4%
+22,Middletown Twp,Middletown Twp Lower 11,22110-1,79,80,11,170,264,311,130,705,875,19.4%
+22,Middletown Twp,Middletown Twp Lower 12,22120-1,82,97,11,190,156,209,63,428,618,30.7%
+22,Middletown Twp,Middletown Twp Lower 13,22130-1,161,269,27,457,758,"1,633",583,"2,974","3,431",13.3%
+22,Middletown Twp,Middletown Twp Upper 1,22210-1,185,186,34,405,479,629,253,"1,361","1,766",22.9%
+22,Middletown Twp,Middletown Twp Upper 2,22220-1,212,187,29,428,513,570,259,"1,342","1,770",24.2%
+22,Middletown Twp,Middletown Twp Upper 3,22230-1,286,317,45,648,804,733,383,"1,920","2,568",25.2%
+22,Middletown Twp,Middletown Twp Upper 4,22240-1,211,198,17,426,509,542,218,"1,269","1,695",25.1%
+22,Middletown Twp,Middletown Twp Upper 5,22250-1,218,353,36,607,490,568,277,"1,335","1,942",31.3%
+22,Middletown Twp,Middletown Twp Upper 6,22260-1,216,270,23,509,423,442,180,"1,045","1,554",32.8%
+22,Middletown Twp,Middletown Twp Upper 7,22270-1,164,208,20,392,389,419,201,"1,009","1,401",28.0%
+22,Middletown Twp,Middletown Twp Upper 8,22280-1,157,185,33,375,522,631,323,"1,476","1,851",20.3%
+22,Middletown Twp,Middletown Twp Upper 9,22290-1,240,306,41,587,377,362,158,897,"1,484",39.6%
+23,Milford Twp,Milford Twp Roeder,23010-1,205,113,26,344,389,230,143,762,"1,106",31.1%
+23,Milford Twp,Milford Twp Roseville,23020-1,242,107,23,372,475,282,194,951,"1,323",28.1%
+23,Milford Twp,Milford Twp Shelly,23030-1,323,230,37,590,775,572,336,"1,683","2,273",26.0%
+23,Milford Twp,Milford Twp Trumbauersville,23040-1,427,263,56,746,899,657,412,"1,968","2,714",27.5%
+24,Morrisville Boro,Morrisville Boro 1st,24010-1,89,187,18,294,283,555,269,"1,107","1,401",21.0%
+24,Morrisville Boro,Morrisville Boro 2nd,24020-1,104,165,22,291,363,681,292,"1,336","1,627",17.9%
+24,Morrisville Boro,Morrisville Boro 3rd,24030-1,130,226,42,398,310,640,266,"1,216","1,614",24.7%
+24,Morrisville Boro,Morrisville Boro 4th,24040-1,79,172,11,262,240,901,274,"1,415","1,677",15.6%
+25,New Britain Boro,New Britain Boro,25000-1,251,252,28,531,474,525,260,"1,259","1,790",29.7%
+26,New Britain Twp,New Britain Twp East,26010-1,349,271,50,670,697,596,360,"1,653","2,323",28.8%
+26,New Britain Twp,New Britain Twp West 1,26021-1,233,231,47,511,483,410,244,"1,137","1,648",31.0%
+26,New Britain Twp,New Britain Twp West 2,26022-1,247,205,40,492,490,356,216,"1,062","1,554",31.7%
+26,New Britain Twp,New Britain Twp West 2A,26022-2,16,13,2,31,29,37,26,92,123,25.2%
+26,New Britain Twp,New Britain Twp South 1,26031-1,264,273,45,582,619,654,288,"1,561","2,143",27.2%
+26,New Britain Twp,New Britain Twp South 2,26032-1,226,257,38,521,427,379,231,"1,037","1,558",33.4%
+27,New Hope Boro,New Hope Boro,27000-1,132,399,57,588,489,843,485,"1,817","2,405",24.4%
+28,Newtown Boro,Newtown Boro 1st,28010-1,160,220,28,408,205,267,132,604,"1,012",40.3%
+28,Newtown Boro,Newtown Boro 2nd,28020-1,176,179,30,385,231,272,159,662,"1,047",36.8%
+29,Newtown Twp,Newtown Twp 1,29010-1,171,230,21,422,316,405,223,944,"1,366",30.9%
+29,Newtown Twp,Newtown Twp 2,29020-1,233,277,48,558,558,529,344,"1,431","1,989",28.1%
+29,Newtown Twp,Newtown Twp 3,29030-1,181,260,34,475,451,473,270,"1,194","1,669",28.5%
+29,Newtown Twp,Newtown Twp 4,29040-1,111,136,15,262,281,315,167,763,"1,025",25.6%
+29,Newtown Twp,Newtown Twp 5,29050-1,198,253,40,491,479,504,278,"1,261","1,752",28.0%
+29,Newtown Twp,Newtown Twp 6,29060-1,316,345,71,732,761,689,467,"1,917","2,649",27.6%
+29,Newtown Twp,Newtown Twp 7,29070-1,296,319,60,675,675,691,416,"1,782","2,457",27.5%
+29,Newtown Twp,Newtown Twp 8,29080-1,302,372,59,733,863,896,524,"2,283","3,016",24.3%
+30,Nockamixon Twp,Nockamixon Twp Nockamixon,30010-1,242,178,31,451,454,260,187,901,"1,352",33.4%
+30,Nockamixon Twp,Nockamixon Twp Revere,30020-1,256,99,22,377,467,272,209,948,"1,325",28.5%
+31,Northampton Twp,Northampton Twp 1,31010-1,377,300,49,726,629,573,246,"1,448","2,174",33.4%
+31,Northampton Twp,Northampton Twp 2,31020-1,199,102,8,309,460,379,179,"1,018","1,327",23.3%
+31,Northampton Twp,Northampton Twp 3,31030-1,154,140,23,317,531,351,196,"1,078","1,395",22.7%
+31,Northampton Twp,Northampton Twp 4,31040-1,308,218,39,565,723,464,260,"1,447","2,012",28.1%
+31,Northampton Twp,Northampton Twp 5,31050-1,319,182,31,532,721,514,233,"1,468","2,000",26.6%
+31,Northampton Twp,Northampton Twp 6,31060-1,317,175,33,525,773,557,249,"1,579","2,104",25.0%
+31,Northampton Twp,Northampton Twp 7,31070-1,223,161,30,414,628,481,229,"1,338","1,752",23.6%
+31,Northampton Twp,Northampton Twp 8,31080-1,281,171,39,491,564,348,226,"1,138","1,629",30.1%
+31,Northampton Twp,Northampton Twp 9,31090-1,291,236,36,563,555,447,219,"1,221","1,784",31.6%
+31,Northampton Twp,Northampton Twp 10,31100-1,131,159,30,320,493,445,231,"1,169","1,489",21.5%
+31,Northampton Twp,Northampton Twp 11,31110-1,216,293,30,539,507,512,243,"1,262","1,801",29.9%
+31,Northampton Twp,Northampton Twp 12,31120-1,269,183,26,478,564,416,162,"1,142","1,620",29.5%
+31,Northampton Twp,Northampton Twp 13,31130-1,299,181,41,521,588,405,236,"1,229","1,750",29.8%
+31,Northampton Twp,Northampton Twp 14,31140-1,298,258,37,593,884,906,466,"2,256","2,849",20.8%
+31,Northampton Twp,Northampton Twp 15,31150-1,364,234,45,643,446,451,166,"1,063","1,706",37.7%
+31,Northampton Twp,Northampton Twp 16,31160-1,129,155,22,306,402,420,167,989,"1,295",23.6%
+31,Northampton Twp,Northampton Twp 17,31170-1,158,125,15,298,343,299,127,769,"1,067",27.9%
+31,Northampton Twp,Northampton Twp 18,31180-1,191,127,26,344,566,442,192,"1,200","1,544",22.3%
+32,Penndel Boro,Penndel Boro,32000-1,167,267,23,457,372,527,232,"1,131","1,588",28.8%
+33,Perkasie Boro,Perkasie Boro 1st,33010-1,361,287,43,691,573,501,299,"1,373","2,064",33.5%
+33,Perkasie Boro,Perkasie Boro 2nd,33020-1,279,194,32,505,488,493,300,"1,281","1,786",28.3%
+33,Perkasie Boro,Perkasie Boro 3rd,33030-1,432,325,47,804,804,720,391,"1,915","2,719",29.6%
+34,Plumstead Twp,Plumstead Twp 1,34010-1,321,234,39,594,596,464,268,"1,328","1,922",30.9%
+34,Plumstead Twp,Plumstead Twp 2,34020-1,322,200,47,569,597,491,309,"1,397","1,966",28.9%
+34,Plumstead Twp,Plumstead Twp 3,34030-1,258,196,31,485,766,570,370,"1,706","2,191",22.1%
+34,Plumstead Twp,Plumstead Twp 4,34040-1,280,267,54,601,801,836,459,"2,096","2,697",22.3%
+34,Plumstead Twp,Plumstead Twp 5,34050-1,259,189,36,484,703,486,335,"1,524","2,008",24.1%
+35,Quakertown Boro,Quakertown Boro 1st 1st,35011-1,161,113,17,291,377,443,267,"1,087","1,378",21.1%
+35,Quakertown Boro,Quakertown Boro 1st 2nd,35012-1,158,128,25,311,326,394,201,921,"1,232",25.2%
+35,Quakertown Boro,Quakertown Boro 2nd,35020-1,68,66,13,147,205,243,117,565,712,20.6%
+35,Quakertown Boro,Quakertown Boro 3rd,35030-1,186,126,28,340,439,452,246,"1,137","1,477",23.0%
+35,Quakertown Boro,Quakertown Boro 4th,35040-1,150,88,18,256,289,304,178,771,"1,027",24.9%
+36,Richland Twp,Richland Twp 1,36010-1,506,331,69,906,"1,082",882,526,"2,490","3,396",26.7%
+36,Richland Twp,Richland Twp 2,36020-1,328,179,24,531,675,520,318,"1,513","2,044",26.0%
+36,Richland Twp,Richland Twp 3,36030-1,185,123,25,333,496,444,245,"1,185","1,518",21.9%
+36,Richland Twp,Richland Twp 4,36040-1,286,179,58,523,807,576,376,"1,759","2,282",22.9%
+37,Richlandtown Boro,Richlandtown Boro,37000-1,132,62,27,221,239,209,138,586,807,27.4%
+38,Riegelsville Boro,Riegelsville Boro,38000-1,130,121,20,271,141,157,100,398,669,40.5%
+39,Sellersville Boro,Sellersville Boro 1st,39010-1,148,158,34,340,319,312,187,818,"1,158",29.4%
+39,Sellersville Boro,Sellersville Boro 2nd,39020-1,65,69,13,147,152,131,77,360,507,29.0%
+39,Sellersville Boro,Sellersville Boro 3rd,39030-1,168,137,24,329,462,465,246,"1,173","1,502",21.9%
+40,Silverdale Boro,Silverdale Boro,40000-1,121,45,10,176,210,163,85,458,634,27.8%
+41,Solebury Twp,Solebury Twp Lower 1,41011-1,144,229,33,406,425,549,297,"1,271","1,677",24.2%
+41,Solebury Twp,Solebury Twp Lower 2,41012-1,180,219,28,427,534,441,290,"1,265","1,692",25.2%
+41,Solebury Twp,Solebury Twp Middle,41020-1,232,468,58,758,523,789,427,"1,739","2,497",30.4%
+41,Solebury Twp,Solebury Twp Upper,41030-1,226,356,48,630,551,536,277,"1,364","1,994",31.6%
+42,Springfield Twp,Springfield Twp East,42010-1,219,164,33,416,402,324,212,938,"1,354",30.7%
+42,Springfield Twp,Springfield Twp Middle,42020-1,229,152,35,416,457,294,194,945,"1,361",30.6%
+42,Springfield Twp,Springfield Twp West,42030-1,208,100,19,327,412,303,211,926,"1,253",26.1%
+43,Telford Boro,Telford Boro,43000-1,265,126,27,418,459,389,214,"1,062","1,480",28.2%
+44,Tinicum Twp,Tinicum Twp Delaware,44010-1,131,181,31,343,342,275,178,795,"1,138",30.1%
+44,Tinicum Twp,Tinicum Twp Tinicum,44020-1,173,136,25,334,367,232,166,765,"1,099",30.4%
+44,Tinicum Twp,Tinicum Twp Tohickon,44030-1,163,204,26,393,348,237,169,754,"1,147",34.3%
+45,Trumbauersville Boro,Trumbauersville Boro,45000-1,103,59,11,173,173,164,104,441,614,28.2%
+46,Tullytown Boro,Tullytown Boro,46000-1,99,366,18,483,294,591,199,"1,084","1,567",30.8%
+47,Upper Makefield Twp,Upper Makefield Twp 1,47010-1,281,219,48,548,332,285,204,821,"1,369",40.0%
+47,Upper Makefield Twp,Upper Makefield Twp 2,47020-1,322,297,49,668,588,430,286,"1,304","1,972",33.9%
+47,Upper Makefield Twp,Upper Makefield Twp 3,47030-1,388,313,46,747,695,467,350,"1,512","2,259",33.1%
+47,Upper Makefield Twp,Upper Makefield Twp 4,47040-1,370,371,75,816,621,449,416,"1,486","2,302",35.4%
+48,Upper Southampton Twp,Upper Southampton Twp East 1,48011-1,200,112,12,324,458,307,139,904,"1,228",26.4%
+48,Upper Southampton Twp,Upper Southampton Twp East 2,48012-1,268,180,17,465,652,537,235,"1,424","1,889",24.6%
+48,Upper Southampton Twp,Upper Southampton Twp North 1,48021-1,71,43,8,122,219,247,92,558,680,17.9%
+48,Upper Southampton Twp,Upper Southampton Twp North 2,48022-1,164,94,18,276,373,276,162,811,"1,087",25.4%
+48,Upper Southampton Twp,Upper Southampton Twp North 3,48023-1,111,105,4,220,268,240,102,610,830,26.5%
+48,Upper Southampton Twp,Upper Southampton Twp North 4,48024-1,137,78,10,225,318,244,106,668,893,25.2%
+48,Upper Southampton Twp,Upper Southampton Twp South 1,48031-1,206,186,24,416,668,570,204,"1,442","1,858",22.4%
+48,Upper Southampton Twp,Upper Southampton Twp South 2,48032-1,169,115,18,302,445,344,157,946,"1,248",24.2%
+48,Upper Southampton Twp,Upper Southampton Twp West 1,48041-1,179,136,9,324,324,262,114,700,"1,024",31.6%
+48,Upper Southampton Twp,Upper Southampton Twp West 2,48042-1,176,119,15,310,396,352,127,875,"1,185",26.2%
+49,Warminster Twp,Warminster Twp 1,49010-1,118,93,11,222,277,280,114,671,893,24.9%
+49,Warminster Twp,Warminster Twp 2,49020-1,45,93,4,142,218,501,194,913,"1,055",13.5%
+49,Warminster Twp,Warminster Twp 3,49030-1,194,173,15,382,620,764,363,"1,747","2,129",17.9%
+49,Warminster Twp,Warminster Twp 4,49040-1,166,121,16,303,354,349,144,847,"1,150",26.3%
+49,Warminster Twp,Warminster Twp 5,49050-1,140,121,9,270,419,347,162,928,"1,198",22.5%
+49,Warminster Twp,Warminster Twp 6,49060-1,168,119,17,304,396,352,153,901,"1,205",25.2%
+49,Warminster Twp,Warminster Twp 7,49070-1,213,186,28,427,531,434,194,"1,159","1,586",26.9%
+49,Warminster Twp,Warminster Twp 8,49080-1,223,153,28,404,485,388,183,"1,056","1,460",27.7%
+49,Warminster Twp,Warminster Twp 9,49090-1,225,194,30,449,450,396,179,"1,025","1,474",30.5%
+49,Warminster Twp,Warminster Twp 10,49100-1,150,250,19,419,485,505,172,"1,162","1,581",26.5%
+49,Warminster Twp,Warminster Twp 11,49110-1,247,250,23,520,616,638,241,"1,495","2,015",25.8%
+49,Warminster Twp,Warminster Twp 12,49120-1,296,283,27,606,409,375,147,931,"1,537",39.4%
+49,Warminster Twp,Warminster Twp 13,49130-1,216,137,23,376,517,439,183,"1,139","1,515",24.8%
+49,Warminster Twp,Warminster Twp 14,49140-1,380,523,49,952,783,545,210,"1,538","2,490",38.2%
+49,Warminster Twp,Warminster Twp 15,49150-1,119,127,11,257,250,272,111,633,890,28.9%
+49,Warminster Twp,Warminster Twp 16,49160-1,72,66,15,153,233,442,192,867,"1,020",15.0%
+49,Warminster Twp,Warminster Twp 17,49170-1,110,128,22,260,360,267,115,742,"1,002",25.9%
+50,Warrington Twp,Warrington Twp 1,50010-1,283,249,49,581,618,522,277,"1,417","1,998",29.1%
+50,Warrington Twp,Warrington Twp 2,50020-1,407,347,68,822,872,701,423,"1,996","2,818",29.2%
+50,Warrington Twp,Warrington Twp 3,50030-1,202,206,33,441,430,329,186,945,"1,386",31.8%
+50,Warrington Twp,Warrington Twp 4,50040-1,220,273,28,521,617,807,296,"1,720","2,241",23.2%
+50,Warrington Twp,Warrington Twp 5,50050-1,324,262,63,649,862,870,459,"2,191","2,840",22.9%
+50,Warrington Twp,Warrington Twp 6,50060-1,307,234,35,576,721,602,318,"1,641","2,217",26.0%
+50,Warrington Twp,Warrington Twp 7,50070-1,383,331,58,772,767,752,421,"1,940","2,712",28.5%
+50,Warrington Twp,Warrington Twp 8,50080-1,252,210,25,487,713,648,319,"1,680","2,167",22.5%
+51,Warwick Twp,Warwick Twp 1,51010-1,345,209,38,592,600,497,263,"1,360","1,952",30.3%
+51,Warwick Twp,Warwick Twp 2,51020-1,518,469,61,"1,048",898,841,431,"2,170","3,218",32.6%
+51,Warwick Twp,Warwick Twp 3,51030-1,273,228,52,553,677,569,369,"1,615","2,168",25.5%
+51,Warwick Twp,Warwick Twp 4,51040-1,372,319,53,744,832,612,366,"1,810","2,554",29.1%
+51,Warwick Twp,Warwick Twp 5,51050-1,268,180,52,500,511,341,239,"1,091","1,591",31.4%
+52,West Rockhill Twp,West Rockhill Twp Argus,52010-1,236,148,28,412,417,224,165,806,"1,218",33.8%
+52,West Rockhill Twp,West Rockhill Twp Rockhill,52020-1,508,270,53,831,897,570,307,"1,774","2,605",31.9%
+53,Wrightstown Twp,Wrightstown Twp,53000-1,471,308,56,835,866,599,466,"1,931","2,766",30.2%
+54,Yardley Boro,Yardley Boro,54000-1,212,383,74,669,492,721,410,"1,623","2,292",29.2%
