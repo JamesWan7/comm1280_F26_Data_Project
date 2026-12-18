@@ -1,4 +1,4 @@
-## Data files for COMM1280 Final Data Project
+## Data files
 This folder contains several raw precinct election files, a GeoJSON precinct file, and a processed data file of summary data.
 
 * Raw data files for turnout by precinct for each election from 2018 to 2025
