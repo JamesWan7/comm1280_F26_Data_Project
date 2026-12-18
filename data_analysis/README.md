@@ -1,4 +1,4 @@
-## Data analysis notebooks for COMM1280 Final Data Project
+## Data analysis notebooks and output images
 
 * `output` folder contains PNG images of graphs and maps created by the notebooks in this folder
   * From `Aggregations.ipynb`
@@ -14,7 +14,7 @@
     * `correlation`
     * `maps`
     * `registration`
-    * `tables`
+    * `tables` - CSV files
 * `precinct_maps.ipynb`
   * Cleans each precinct election file and merges it with the GeoJSON for mapping
   * Creates maps as described above
