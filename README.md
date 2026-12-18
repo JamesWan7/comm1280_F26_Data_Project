@@ -51,6 +51,8 @@ In November 2025, 44 precincts had more registered Republicans but more Democrat
 - **Bucks County precinct turnout-by-party files, 2018–2026**: https://www.buckscounty.gov/186/Voter-Statistics
 - **Bucks County precinct boundaries (GeoJSON)**
 
+- Brainstorming document with all rough drafts/notes: https://docs.google.com/document/d/1sjWeI0OyZ6-yINxfIJGi7ReOu9K-7fwMJyH9-MgOh78/edit?usp=sharing
+
 ## Repository Structure
 | Folder | What's inside |
 |---|---|
