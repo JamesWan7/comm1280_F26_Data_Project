@@ -83,9 +83,8 @@ Run each notebook top to bottom from the `data_analysis/` folder (**Kernel → R
 
 ## AI Disclosure
 
-### 
+### Pritika
 **Claude (Anthropic), via Claude Code and claude.ai.** Transcripts:
-- [link: Claude Code session transcript, Dec 16–18, 2026]
 - https://claude.ai/share/2ad670d6-4dbb-475e-8f99-7047c02835a7
 
 **How it was used:**
@@ -101,4 +100,4 @@ Run each notebook top to bottom from the `data_analysis/` folder (**Kernel → R
 - Converting election data to CSV, plus reminders on appending columns and plotting (Claude); final plots used syntax from course assignments instead: https://claude.ai/share/abea8c29-a398-4a45-bdb1-b7fc9bc5a1c3
 
 ### James
-- [James: add any AI use, or "No AI tools used."]
+- James: No AI tools used.
