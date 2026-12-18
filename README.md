@@ -1,45 +1,104 @@
-# Red on Paper, Blue at the Polls? Exploring Election Data in Bucks County, Pennsylvania
+# Red on Paper, Blue at the Polls?
+### Exploring Election Data in Bucks County, Pennsylvania
 
-Final data project for COMM 1280 (Data Science for Communication) fall 2026, an undergraduate class at the University of Pennsylvania
+**Pritika Kharkwal · Gabri Kurtzer-Ellenbogen · James Wan**
+Final Data Project · COMM 1280: Data Science for Communication · University of Pennsylvania · Fall 2026
 
-**Collaborators:** Pritika Kharkwal, Gabri Kurtzer-Ellenbogen, James Wan
+---
 
-## Overview
-Bucks County, Pennsylvania — located just northeast of Philadelphia — is known as one of the nation’s swingiest counties, often looked to as a bellwether for the political direction of Pennsylvania and the nation as a whole. Our project dissects what makes Bucks such a district to watch on election nights. We analyze and map voter registration and turnout trends over the last 17 elections (primaries and generals from Spring 2018 - Spring 2026) on a countywide and precinct level to tell a riveting voter data story! 
+## Project Overview
+Bucks County, the suburban county just northeast of Philadelphia, is one of the most closely watched counties in Pennsylvania on election night. Between 2018 and 2025, it flipped from majority-Democratic to majority-Republican *on paper*. But registering isn't voting.
 
-## Contents
-* `data` -- here is where our raw data files can be found, along with the summary file we created pulling top-lines from the last nine election cycles.
-* `data_analysis` -- here we get messy with the details and analysis. Pritika's comparison of voter registration and turnout on a precinct and county level can be found in the notebook `Turnout vs registration analysis.ipynb`, Gabri's topline analyses of by-party turnout and voter registration trends in generals and primaries, off-years and on-years, can be found under  `Aggregations.ipynb` while James' magic with the maps putting it all together is under...`precinct_maps.ipynb`
-* `data_story` -- are you ready to be an expert on all things Bucks County voter trends? Read our data story and you'll have some good statistics and analyses to pull out as party-tricks at your next election night watch party.
-* `presentations` - want a brief overview of our process? check out our slides here to see where we were at -- what we had found and where we hoped to keep exploring -- just a few weeks ago. 
+We analyze **17 elections** (every primary and general from Spring 2018 through Spring 2026) across all **304 precincts** to ask: **if Bucks County turned red on paper, who actually shows up at the polls, and where?**
+
+> **Important:** our data shows **who turned out, by party registration**, not who anyone voted for.
+
+## Final Deliverables
+- **[Data Story](data_story/README.md)**: the full narrative, with maps and charts
+- **[The Three of Us Cam](LINK-TO-VIDEO)**: our creative output, an election-night-style breakdown of our findings
+- **[Data Analysis](data_analysis/)**: cleaning, analysis, and mapping notebooks
+- **[Data](data/)**: raw precinct files and our county summary file
+- **[Presentations](presentations/)**: our initial and progress-update slides
+
+## Research Questions
+1. Did Bucks County actually turn Republican on paper, and who gained or lost?
+2. Where did registration change the most?
+3. Does registration match who actually turns out?
+4. How does turnout differ across on-years, off-years, primaries, and generals?
+
+## Key Findings
+**1. Bucks flipped red on paper.**
+Democrats led registration by about 10,400 in 2018; by 2025, Republicans led by about 10,200. That's a swing of roughly 20,600 voters, and the lines crossed between 2023 and 2024.
+
+**2. Republicans gained; they didn't just benefit from Democrats leaving.**
+From 2018 to 2025, Republicans added 16,791 registered voters, "Other" (independents and third parties) added 10,995, and Democrats lost 3,813. "Other" grew fastest: +14.6%.
+
+**3. Two Bucks Counties.**
+223 of 304 precincts (73%) got redder on paper. The biggest shifts were in Lower Bucks: Bristol Borough (+23.1 points), Bristol Township (+16.4), Falls (+14.6). Upper Makefield (−8.7), Doylestown Township (−7.9), and Solebury (−7.6) moved the other way.
+
+**4. Republicans usually turn out at higher rates…**
+Republicans had the higher turnout rate in every on-year general (2018, 2020, 2022, 2024) and in the 2019 and 2021 off-year generals.
+
+**5. …until recent off-years.**
+Democrats out-turned-out Republicans in 2023 (47.0% vs 45.0%) and 2025 (57.9% vs 50.1%). The number of precincts where Democrats turned out at a higher rate jumped from 57 in 2024 to 288 in 2025.
+
+**6. Red on paper, blue at the polls.**
+In November 2025, 44 precincts had more registered Republicans but more Democratic voters. Precincts that moved red on paper were barely more likely to turn out Republican (r ≈ 0.17).
+
+*These are descriptive patterns in aggregate precinct data. They don't explain why registration changed (party switching, new registrants, and voter-roll updates look identical in this data) and don't establish cause.*
+
+## Data Sources
+- **Bucks County precinct turnout-by-party files, 2018–2026**: [SOURCE NAME + LINK: fill in where the files came from]
+- **Bucks County precinct boundaries (GeoJSON)**: [SOURCE + LINK]
+
+## Repository Structure
+| Folder | What's inside |
+|---|---|
+| `data/` | 17 raw precinct files, precinct map GeoJSON, `summary_data.csv` (county totals per election) |
+| `data_analysis/Turnout vs registration analysis.ipynb` | **Pritika**: registration vs turnout by county, precinct, and town; paper-vs-polls map; correlation |
+| `data_analysis/Aggregations.ipynb` | **Gabri**: countywide turnout and registration trends by party, on-years vs off-years, primaries vs generals |
+| `data_analysis/precinct_maps.ipynb` | **James**: Republican-vs-Democratic turnout-gap maps for every election |
+| `data_analysis/output/` | All figures and tables, organized by type (`registration/`, `maps/`, `correlation/`, `tables/`, `turnoutbyyear/`, `rd_turnout_diff/`) |
+| `data_story/` | Data story and creative output |
+| `presentations/` | Project slides |
+
+## Methodology
+We used Python (pandas, NumPy, matplotlib, geopandas) to:
+- combine all 17 election files into one table;
+- compute registration (voted + did not vote), the Republican registration lead, and each party's turnout rate;
+- compare 2018 and 2025 at the precinct and town level;
+- join results to precinct boundaries to map them.
+
+**A data quirk we handled:** odd-year files include two small branch precincts (Hilltown Twp *Fairhill 2A* and New Britain Twp *West 2A*) that don't appear in even years. We merged each into its parent precinct and verified that county totals were identical before and after, so no voters were lost.
+
+## Reproducibility
+Run each notebook top to bottom from the `data_analysis/` folder (**Kernel → Restart Kernel and Run All Cells**). Figures save automatically to `data_analysis/output/`.
+<!-- Only add a line like "All notebooks ran successfully from a fresh kernel on [date]" once you've actually done it. -->
+
+## Limitations
+- Turnout by party is not vote choice.
+- We can't tell why registration changed.
+- "Other" combines unaffiliated voters and all minor parties.
+- Off-year and presidential-year turnout behave differently, so single elections shouldn't be over-read.
 
 ## AI Disclosure
-### Pritika
-The following external resources and AI tools were used for assistance with data preparation, troubleshooting, and analytical methods beyond the material covered in class.
 
-**1. Code and Methods Beyond Course Content**
-* The following Python functions, methods, and concepts were used that were not covered directly in course instruction:
-* Data loading and preparation: pd.concat, os.path.exists, continue, and the thousands= and dtype= parameters when reading files.
-* Data validation: .all().all() for comparing tables during the data merge process, particularly to account for inconsistencies in precinct-level data.
-* Mapping and visualization: TwoSlopeNorm for diverging color scales (referenced from an existing course-related notebook) and Patch for custom map legends.
-* Data analysis: (x > 0).sum() for counting positive values and index alignment when calculating precinct-level changes.
-* Statistical analysis: R-squared (R²) as a measure of fit in scatterplot analysis.
-* Additional visualization and formatting: spines, set_major_formatter, axhline, axvline, invert_yaxis, loc="left", frameon, and custom numeric formatting ("{v:+,}").
-* Data organization: as_index=False in pandas grouping operations.
+### 
+**Claude (Anthropic), via Claude Code and claude.ai.** Transcripts:
+- [link: Claude Code session transcript, Dec 16–18, 2026]
+- https://claude.ai/share/2ad670d6-4dbb-475e-8f99-7047c02835a7
 
-**2. Claude AI Assistance**
+**How it was used:**
+- **Analysis code:** Claude provided a step-by-step notebook guide with explanations. I typed and ran each cell, checked the outputs, and later restyled the code to match course conventions.
+- **Techniques beyond course content:** `os.makedirs`, `os.path.exists` + `continue`, `read_csv(thousands=, dtype=)`, `pd.concat`, `.all().all()` (merge check), counting with True = 1, index alignment, `Patch` legends, r², and chart formatting (`spines`, `set_major_formatter`, `axhline`/`axvline`, `invert_yaxis`, `loc="left"`, `frameon`, `"{v:+,}"`).
+- **Writing:** Claude drafted early versions of some notebook interpretation paragraphs, connector text for the first third of the data story, and my video monologue. I revised these.
+- **Workflow:** GitHub/Git troubleshooting and README structure.
 
-Claude was used as a supplementary resource for understanding unfamiliar syntax, troubleshooting errors, and assisting with data preparation. The shared conversations documenting this assistance are linked below.
-* Data analysis and implementation: https://claude.ai/share/2ad670d6-4dbb-475e-8f99-7047c02835a7 — Assistance with Python code and analytical methods extending beyond course content.
-* Error resolution and file organization: https://claude.ai/share/43abb4c6-8287-419f-8e0d-84600a227800 — Assistance troubleshooting code errors and moving files between folders.
-* Data conversion and Python syntax reference: https://claude.ai/share/abea8c29-a398-4a45-bdb1-b7fc9bc5a1c3 — Assistance converting Bucks County election data into CSV files, along with examples of appending columns to a DataFrame and creating plots. The plotting syntax ultimately used was drawn from concepts and examples practiced in course assignments rather than Claude's suggested implementations.
-
-**3. Additional Reference Material**
-* Existing course-related notebook: Referenced for the implementation of TwoSlopeNorm and pad_inches=0.25 in map visualization.
-
-Claude was used as a reference and troubleshooting tool; the final code and analytical implementations were adapted and applied within the project.
+**From a teammate:** `TwoSlopeNorm` and `pad_inches=0.25` were adapted from James's `precinct_maps.ipynb`.
 
 ### Gabri
-* Code I needed help with to resolve errors and move files between folders (Claude): https://claude.ai/share/43abb4c6-8287-419f-8e0d-84600a227800
+- Error fixes and moving files between folders (Claude): https://claude.ai/share/43abb4c6-8287-419f-8e0d-84600a227800
+- Converting election data to CSV, plus reminders on appending columns and plotting (Claude); final plots used syntax from course assignments instead: https://claude.ai/share/abea8c29-a398-4a45-bdb1-b7fc9bc5a1c3
 
-* Code to convert Bucks County election data to csv files, also includes code reminding me how to append columns to a data frame and plot (for the plots, I ended up finding syntax I practiced in different assignments for line plots and bar charts, so I didn’t use what Claude gave me) (Claude): https://claude.ai/share/abea8c29-a398-4a45-bdb1-b7fc9bc5a1c3
+### James
+- [James: add any AI use, or "No AI tools used."]
