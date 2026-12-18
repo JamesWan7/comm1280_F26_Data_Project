@@ -28,6 +28,7 @@ The following external resources and AI tools were used for assistance with data
 * Data organization: as_index=False in pandas grouping operations.
 
 **2. Claude AI Assistance**
+
 Claude was used as a supplementary resource for understanding unfamiliar syntax, troubleshooting errors, and assisting with data preparation. The shared conversations documenting this assistance are linked below.
 * Data analysis and implementation: https://claude.ai/share/2ad670d6-4dbb-475e-8f99-7047c02835a7 — Assistance with Python code and analytical methods extending beyond course content.
 * Error resolution and file organization: https://claude.ai/share/43abb4c6-8287-419f-8e0d-84600a227800 — Assistance troubleshooting code errors and moving files between folders.
