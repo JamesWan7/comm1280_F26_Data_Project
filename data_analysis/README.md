@@ -11,6 +11,10 @@
     * `avg_party_turnout_diff.png` - across 2018 to 2025
     * `avg_all_turnout_diff.png` - across 2018 to 2025
   * From `Turnout vs registration analysis.ipynb`
+    * `correlation`
+    * `maps`
+    * `registration`
+    * `tables`
 * `precinct_maps.ipynb`
   * Cleans each precinct election file and merges it with the GeoJSON for mapping
   * Creates maps as described above
